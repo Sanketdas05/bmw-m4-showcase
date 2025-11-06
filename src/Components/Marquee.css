@@ -1,0 +1,27 @@
+.marquee-container {
+  width: 100vw;
+  overflow: hidden;
+  position: relative;
+  background: transparent;
+  height: 10vw; /* match as needed */
+  display: flex;
+  align-items: center;
+}
+
+.marquee-content {
+  position: absolute;
+  left: 0; top: 0;
+  width: max-content;
+  animation: marquee-infinite linear infinite;
+}
+
+.marquee-flex {
+  display: flex;
+  align-items: center;
+  gap: 3vw;
+}
+
+@keyframes marquee-infinite {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
